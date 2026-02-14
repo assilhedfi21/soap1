@@ -1,0 +1,11 @@
+com\example\bank\ws\GetAccountResponse.class
+com\example\bank\ws\DepositRequest.class
+com\example\bank\ws\DepositResponse.class
+com\example\bank\ws\TransferResponse.class
+com\example\bank\ws\WithdrawResponse.class
+com\example\bank\ws\GetAccountRequest.class
+com\example\bank\ws\package-info.class
+com\example\bank\ws\WithdrawRequest.class
+com\example\bank\ws\TransferRequest.class
+com\example\bank\ws\ObjectFactory.class
+com\example\bank\ws\AccountType.class
